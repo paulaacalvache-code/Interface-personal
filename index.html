@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[TU MARCA] - Portafolio</title>
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-dark">
+
+  <!-- 1. PORTADA A PANTALLA COMPLETA -->
+  <header class="vh-100 d-flex flex-column justify-content-between text-white"
+          style="background: linear-gradient(rgba(45, 27, 78, 0.35), rgba(45, 27, 78, 0.45)), url('tu-ilustracion-portada.jpg') center/cover no-repeat;">
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark pt-4">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+          <img src="tu-logo.png" alt="Logo [TU MARCA]" width="36" height="36" class="rounded-circle bg-white p-1">
+          <span>[TU MARCA]</span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+          <ul class="navbar-nav align-items-lg-center gap-lg-3 small">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#acerca">Acerca de mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portafolio">Portafolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#manual">Manual de marca</a></li>
+            <li class="nav-item">
+              <a class="btn btn-outline-light rounded-0 px-4 py-2 ms-lg-2" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Título central -->
+    <div class="container text-center my-auto px-3">
+      <h1 class="display-1 fw-bold text-uppercase mb-2" style="letter-spacing: 0.35em;">
+        [TU MARCA]
+      </h1>
+      <p class="fs-5 text-uppercase fw-light opacity-75" style="letter-spacing: 0.25em;">
+        [Tu subtítulo o especialidad]
+      </p>
+    </div>
+
+    <!-- Indicador inferior -->
+    <div class="pb-4 text-center">
+      <a href="#testimonios" class="text-white text-decoration-none opacity-75 small">↓ Explorar</a>
+    </div>
+  </header>
+
+  <!-- 2. TESTIMONIOS EN TEXTO -->
+  <section id="testimonios" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white">
+            <div class="card-body p-0">
+              <p class="card-text text-secondary small mb-0">
+                "[Escribe aquí tu primer testimonio]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white">
+            <div class="card-body p-0">
+              <p class="card-text text-secondary small mb-0">
+                "[Escribe aquí tu segundo testimonio]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white">
+            <div class="card-body p-0">
+              <p class="card-text text-secondary small mb-0">
+                "[Escribe aquí tu tercer testimonio]"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TESTIMONIOS EN VIDEO -->
+  <section class="py-4">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Testimonios en video</h2>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm bg-dark mb-3">
+              <video src="tu-video-01.mp4" class="object-fit-cover w-100 h-100" autoplay loop muted playsinline></video>
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Nombre / Título 1]</h3>
+              <p class="small text-secondary mb-0">
+                "[Descripción o comentario del video 1]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm bg-dark mb-3">
+              <video src="tu-video-02.mp4" class="object-fit-cover w-100 h-100" autoplay loop muted playsinline></video>
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Nombre / Título 2]</h3>
+              <p class="small text-secondary mb-0">
+                "[Descripción o comentario del video 2]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm bg-dark mb-3">
+              <video src="tu-video-03.mp4" class="object-fit-cover w-100 h-100" autoplay loop muted playsinline></video>
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Nombre / Título 3]</h3>
+              <p class="small text-secondary mb-0">
+                "[Descripción o comentario del video 3]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm bg-dark mb-3">
+              <video src="tu-video-04.mp4" class="object-fit-cover w-100 h-100" autoplay loop muted playsinline></video>
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Nombre / Título 4]</h3>
+              <p class="small text-secondary mb-0">
+                "[Descripción o comentario del video 4]"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. TRABAJOS REALIZADOS -->
+  <section id="portafolio" class="py-5">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Trabajos realizados</h2>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-1x1 rounded-4 overflow-hidden shadow-sm bg-white mb-3">
+              <img src="tu-trabajo-01.jpg" alt="[Proyecto 1]" class="object-fit-cover w-100 h-100">
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Proyecto / Cliente 1]</h3>
+              <p class="small text-secondary mb-0">
+                "[Detalle o reseña del proyecto 1]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-1x1 rounded-4 overflow-hidden shadow-sm bg-white mb-3">
+              <img src="tu-trabajo-02.jpg" alt="[Proyecto 2]" class="object-fit-cover w-100 h-100">
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Proyecto / Cliente 2]</h3>
+              <p class="small text-secondary mb-0">
+                "[Detalle o reseña del proyecto 2]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-1x1 rounded-4 overflow-hidden shadow-sm bg-white mb-3">
+              <img src="tu-trabajo-03.jpg" alt="[Proyecto 3]" class="object-fit-cover w-100 h-100">
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Proyecto / Cliente 3]</h3>
+              <p class="small text-secondary mb-0">
+                "[Detalle o reseña del proyecto 3]"
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 border-0 bg-transparent">
+            <div class="ratio ratio-1x1 rounded-4 overflow-hidden shadow-sm bg-white mb-3">
+              <img src="tu-trabajo-04.jpg" alt="[Proyecto 4]" class="object-fit-cover w-100 h-100">
+            </div>
+            <div class="card-body p-0">
+              <h3 class="h6 fw-bold text-uppercase mb-1">[Proyecto / Cliente 4]</h3>
+              <p class="small text-secondary mb-0">
+                "[Detalle o reseña del proyecto 4]"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
