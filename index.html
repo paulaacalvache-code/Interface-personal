@@ -10,15 +10,12 @@
     html,
     body {
       min-height: 100vh;
-      width: 100%;
       background-color: #ECDBEB;
       color: #7c0080;
       font-family: 'Belgiano Serif', Georgia, serif;
-      position: relative;
       overflow-x: hidden;
     }
 
-    /* PON AQUÍ TU IMAGEN DE FONDO EN background-image Y AJUSTA opacity SI QUIERES */
     .fondo-decorativo {
       position: fixed;
       inset: 0;
@@ -28,7 +25,6 @@
       background-size: cover;
       opacity: 0.22;
       pointer-events: none;
-      z-index: 0;
     }
 
     nav,
@@ -75,13 +71,6 @@
       background-color: #ffffff;
     }
 
-    .brief-img-sm {
-      width: 100%;
-      height: 220px;
-      object-fit: contain;
-      background-color: #ffffff;
-    }
-
     .carrusel-lento .carousel-item {
       transition: transform 1.2s ease-in-out;
     }
@@ -89,7 +78,7 @@
 </head>
 
 <body>
-  <div class="fondo-decorativo" aria-hidden="true"></div>
+  <div class="fondo-decorativo"></div>
 
   <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3 shadow-sm"
     style="background-color: #ECDBEB; border-bottom: 4px solid #FC8EBE; z-index: 1030;">
@@ -135,18 +124,17 @@
     </div>
   </nav>
 
-  <header id="inicio"
-    class="min-vh-100 d-flex flex-column justify-content-between text-white position-relative overflow-hidden"
+  <header id="inicio" class="min-vh-100 d-flex flex-column justify-content-between text-white overflow-hidden"
     style="padding-top: 115px; background: linear-gradient(135deg, #8B57CA 0%, #7A8BE1 100%);">
     <img src="images/mariposa-fondo.png" alt="" class="position-absolute top-50 start-50 translate-middle"
-      style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; opacity: 0.34; pointer-events: none;">
+      style="max-width: 100%; max-height: 100%; object-fit: contain; opacity: 0.34; pointer-events: none;">
     <div></div>
-    <div class="container text-center my-auto py-5 px-3 position-relative" style="z-index: 1;">
+    <div class="container text-center my-auto py-5 px-3">
       <h1 class="display-2 mb-2 text-white"
         style="letter-spacing: 0.2em; font-family: 'Peach Cake', cursive, sans-serif;">Paula Bustos</h1>
       <p class="fs-5 text-uppercase mb-0" style="letter-spacing: 0.18em; color: #ECDBEB;">Diseñadora Gráfica</p>
     </div>
-    <div class="pb-4 text-center position-relative" style="z-index: 2;">
+    <div class="pb-4 text-center">
       <a href="#investigacion" class="d-inline-block rounded-3 px-4 py-2 text-decoration-none small fw-bold shadow-sm"
         style="background-color: #8B57CA; color: #ECDBEB; border: 2px solid #7c0080;">↓ Explorar</a>
     </div>
@@ -166,8 +154,7 @@
           <div class="col-12 col-md-6">
             <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <p class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Referente 1</p>
-              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Stefan
-                Sagmeister</h3>
+              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Stefan Sagmeister</h3>
               <img src="images/Referente 1.jpg" alt="Referente 1" class="brief-img rounded-3">
             </div>
           </div>
@@ -175,8 +162,7 @@
           <div class="col-12 col-md-6">
             <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <p class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Referente 2</p>
-              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Alex Trochut
-              </h3>
+              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Alex Trochut</h3>
               <img src="images/Referente 2.jpg" alt="Referente 2" class="brief-img rounded-3">
             </div>
           </div>
@@ -184,8 +170,7 @@
           <div class="col-12 col-md-6">
             <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <p class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Referente 3</p>
-              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Jessica Walsh
-              </h3>
+              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Jessica Walsh</h3>
               <img src="images/Referente 3.jpg" alt="Referente 3" class="brief-img rounded-3">
             </div>
           </div>
@@ -193,8 +178,7 @@
           <div class="col-12 col-md-6">
             <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <p class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Referente 4</p>
-              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Leta
-                Sobierajski</h3>
+              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Leta Sobierajski</h3>
               <img src="images/Referente 4.jpg" alt="Referente 4" class="brief-img rounded-3">
             </div>
           </div>
@@ -202,8 +186,7 @@
           <div class="col-12 col-md-6">
             <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <p class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Referente 5</p>
-              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Andrea Núñez
-              </h3>
+              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Andrea Núñez</h3>
               <img src="images/Referente 5.jpg" alt="Referente 5" class="brief-img rounded-3">
             </div>
           </div>
@@ -223,29 +206,19 @@
         <p class="fs-5 mb-4" style="color: #7A8BE1;">Contenido del Brief separado hoja por hoja</p>
 
         <div class="row g-4">
-          <!-- Hoja 2: Inicio -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Inicio</h3>
               <img src="images/Mi foto.jpg" alt="Retrato Inicio" class="brief-img rounded-3 mb-3">
-              <p class="fs-6 mb-0" style="color: #7A8BE1;">¡Hola, hola! Soy Paula, una apasionada del diseño gráfico, el
-                color, las formas y la comunicación visual. Me encanta explorar diferentes estilos y transformar ideas
-                en piezas visuales memorables, ayudando a dar forma y personalidad a proyectos innovadores.</p>
+              <p class="fs-6 mb-0" style="color: #7A8BE1;">¡Hola, hola! Soy Paula, una apasionada del diseño gráfico, el color, las formas y la comunicación visual. Me encanta explorar diferentes estilos y transformar ideas en piezas visuales memorables, ayudando a dar forma y personalidad a proyectos innovadores.</p>
             </div>
           </div>
 
-          <!-- Hoja 3: Acerca de mí -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Acerca de mí
-              </h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Acerca de mí</h3>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Mi Historia</h4>
-              <p class="fs-6 mb-3" style="color: #7A8BE1;">Lo que comenzó como un interés por el color, el dibujo y la
-                atracción por la belleza estética visual se convirtió en mi profesión. Para mí, cada proyecto es un reto
-                visual: tomar una idea y estructurarla dándole una forma amigable y memorable. Creo en el diseño hecho a
-                mano, con criterio visual y mucho detalle y estilo.</p>
+              <p class="fs-6 mb-3" style="color: #7A8BE1;">Lo que comenzó como un interés por el color, el dibujo y la atracción por la belleza estética visual se convirtió en mi profesión. Para mí, cada proyecto es un reto visual: tomar una idea y estructurarla dándole una forma amigable y memorable. Creo en el diseño hecho a mano, con criterio visual y mucho detalle y estilo.</p>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Habilidades</h4>
               <ul class="fs-6 mb-0" style="color: #7A8BE1;">
                 <li>Identidad visual</li>
@@ -257,33 +230,19 @@
             </div>
           </div>
 
-          <!-- Hoja 4: Testimonios -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Testimonios
-              </h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Testimonios</h3>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Oscar Arrieta</h4>
-              <p class="fs-6 mb-3" style="color: #7A8BE1;">Es una persona muy creativa, dinámica y propositiva; sus
-                ideas se potencian con la manera en que resuelve los inconvenientes que se puedan presentar. Están
-                llenas de inspiración tanto personal como de la información que recibe de los clientes, y se esfuerza al
-                máximo para conseguir que se materialicen cumpliendo las necesidades comunicativas que identifica. Es una
-                persona amable, comprometida, responsable, con escucha activa y alta atención a los detalles.</p>
+              <p class="fs-6 mb-3" style="color: #7A8BE1;">Es una persona muy creativa, dinámica y propositiva; sus ideas se potencian con la manera en que resuelve los inconvenientes que se puedan presentar. Están llenas de inspiración tanto personal como de la información que recibe de los clientes, y se esfuerza al máximo para conseguir que se materialicen cumpliendo las necesidades comunicativas que identifica. Es una persona amable, comprometida, responsable, con escucha activa y alta atención a los detalles.</p>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">José Guerrero</h4>
-              <p class="fs-6 mb-0" style="color: #7A8BE1;">Es una persona increíble, de esas que casi siempre saben qué
-                hacer y logran que quienes la rodean se sientan alegres de una forma u otra. Admiro mucho su
-                creatividad, porque siempre tiene una mirada distinta sobre las cosas y encuentra ideas donde otros
-                quizás no las ven. Su inteligencia también destaca muchísimo, no solo por lo que sabe, sino por su forma
-                de pensar, aprender y resolver situaciones, ayudando siempre que puede.</p>
+              <p class="fs-6 mb-0" style="color: #7A8BE1;">Es una persona increíble, de esas que casi siempre saben qué hacer y logran que quienes la rodean se sientan alegres de una forma u otra. Admiro mucho su creatividad, porque siempre tiene una mirada distinta sobre las cosas y encuentra ideas donde otros quizás no las ven. Su inteligencia también destaca muchísimo, no solo por lo que sabe, sino por su forma de pensar, aprender y resolver situaciones, ayudando siempre que puede.</p>
             </div>
           </div>
 
-          <!-- Hojas 5 y 6 juntas: Mis Valores y Herramientas -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Mis Valores y
-                Herramientas</h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Mis Valores y Herramientas</h3>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Mis Valores</h4>
               <ul class="fs-6 mb-3" style="color: #7A8BE1;">
                 <li>Atención al detalle</li>
@@ -301,15 +260,11 @@
             </div>
           </div>
 
-          <!-- Cajón Grano de Oro con 2 botones Abrir PDF -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Grano de Oro
-              </h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Grano de Oro</h3>
               <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Manual de Marca</h4>
-              <img src="images/Logo Grano de Oro.png" alt="Grano de Oro Manual de Marca"
-                class="brief-img rounded-3 mb-3">
+              <img src="images/Logo Grano de Oro.png" alt="Grano de Oro Manual de Marca" class="brief-img rounded-3 mb-3">
               <div class="d-flex flex-wrap gap-2 mt-auto">
                 <a href="pdf/Manual Grano de Oro.pdf" target="_blank" class="btn btn-sm text-white px-3 py-2"
                   style="background-color: #8B57CA; border: 1px solid #7c0080;">Abrir Manual 1</a>
@@ -319,12 +274,9 @@
             </div>
           </div>
 
-          <!-- Cajón Cookie Moon con 2 botones Abrir PDF -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Cookie Moon
-              </h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Cookie Moon</h3>
               <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Manual de Marca</h4>
               <img src="images/Logo Cookie Moon.png" alt="Cookie Moon Manual de Marca" class="brief-img rounded-3 mb-3">
               <div class="d-flex flex-wrap gap-2 mt-auto">
@@ -336,213 +288,235 @@
             </div>
           </div>
 
-          <!-- Raíz Viva sin imagen y con 1 botón PDF -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Raíz Viva</h3>
               <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Manual de Marca</h4>
               <p class="fs-6 mb-2" style="color: #7A8BE1;">Raíz Viva Manual de Marca — RAÍZ VIVA</p>
-              <p class="fs-6 mb-4" style="color: #7A8BE1;">Propuesta de identidad visual orgánica y natural enfocada en la
-                conexión con la tierra y la frescura.</p>
+              <p class="fs-6 mb-4" style="color: #7A8BE1;">Propuesta de identidad visual orgánica y natural enfocada en la conexión con la tierra y la frescura.</p>
               <div class="d-flex flex-wrap gap-2 mt-auto">
-                <a href="pdf/Manual Raiz Viva.pdf" target="_blank" class="btn btn-sm text-white px-3 py-2"
+                <a href="pdf/Brief Raíz Viva.pdf" target="_blank" class="btn btn-sm text-white px-3 py-2"
                   style="background-color: #8B57CA; border: 1px solid #7c0080;">Abrir PDF</a>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 8: Ilustraciones con nombres debajo de cada imagen -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio
-              </h3>
-              <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Ilustraciones *</h4>
-              <div class="row g-3 mb-0">
-                <div class="col-4 text-center">
-                  <img src="images/Ciudad de Noche.jpg" alt="Night City" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Night City</strong></p>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio</h3>
+              <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Ilustraciones *</h4>
+              <div id="carruselIlustraciones" class="carousel slide carrusel-auto carrusel-lento mt-auto" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active text-center">
+                    <img src="images/Ciudad de Noche.jpg" alt="Night City" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Night City</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/amber.jpg" alt="Amber (pony)" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Amber (pony)</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/dulce.jpg" alt="Dulce (gato)" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Dulce (gato)</strong></p>
+                  </div>
                 </div>
-                <div class="col-4 text-center">
-                  <img src="images/amber.jpg" alt="Amber (pony)" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Amber (pony)</strong></p>
-                </div>
-                <div class="col-4 text-center">
-                  <img src="images/dulce.jpg" alt="Dulce (gato)" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Dulce (gato)</strong></p>
-                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselIlustraciones" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselIlustraciones" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 9: Dibujos sin fechas -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Dibujos /
-                Bocetos</h3>
-              <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Ilustración a lápiz</h4>
-              <div class="row g-3 mb-0">
-                <div class="col-4 text-center">
-                  <img src="images/ojo de dragon.png" alt="Ojo de Dragón" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Ojo de Dragón</strong></p>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Dibujos / Bocetos</h3>
+              <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Ilustración a lápiz</h4>
+              <div id="carruselDibujos" class="carousel slide carrusel-auto carrusel-lento mt-auto" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active text-center">
+                    <img src="images/ojo de dragon.png" alt="Ojo de Dragón" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Ojo de Dragón</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/el hombre.png" alt="El hombre que lo ve todo" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>El hombre que lo ve todo</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/Medusa.png" alt="Medusa" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Medusa</strong></p>
+                  </div>
                 </div>
-                <div class="col-4 text-center">
-                  <img src="images/el hombre.png" alt="El hombre que lo ve todo" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>El hombre que lo ve todo</strong></p>
-                </div>
-                <div class="col-4 text-center">
-                  <img src="images/Medusa.png" alt="Medusa" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Medusa</strong></p>
-                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselDibujos" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselDibujos" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 10: Fotografía con nombres debajo de cada imagen -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio
-              </h3>
-              <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Fotografía *</h4>
-              <div class="row g-3 mb-0">
-                <div class="col-4 text-center">
-                  <img src="images/orquidea.png" alt="Orquídea" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Orquídea</strong></p>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio</h3>
+              <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Fotografía *</h4>
+              <div id="carruselFotografia" class="carousel slide carrusel-auto carrusel-lento mt-auto" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active text-center">
+                    <img src="images/orquidea.png" alt="Orquídea" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Orquídea</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/Kandy.png" alt="Kladdy" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Kladdy</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/mural.png" alt="Mural Floral" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Mural Floral</strong></p>
+                  </div>
                 </div>
-                <div class="col-4 text-center">
-                  <img src="images/Kandy.png" alt="Kladdy" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Kladdy</strong></p>
-                </div>
-                <div class="col-4 text-center">
-                  <img src="images/mural.png" alt="Mural Floral" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Mural Floral</strong></p>
-                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselFotografia" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselFotografia" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 11: Fotografía Galería con nombres debajo de cada imagen -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Fotografía
-              </h3>
-              <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Galería</h4>
-              <div class="row g-3 mb-0">
-                <div class="col-4 text-center">
-                  <img src="images/nene.png" alt="Nene" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Nene</strong></p>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Fotografía</h3>
+              <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Galería</h4>
+              <div id="carruselGaleria" class="carousel slide carrusel-auto carrusel-lento mt-auto" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active text-center">
+                    <img src="images/nene.png" alt="Nene" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Nene</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/kuromi.png" alt="Kuromi" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Kuromi</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/velas.png" alt="Noche de Velitas" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Noche de Velitas</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/jardin1.png" alt="Jardín" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Jardín</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/jardin2.png" alt="Flores Rojas" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Flores Rojas</strong></p>
+                  </div>
                 </div>
-                <div class="col-4 text-center">
-                  <img src="images/kuromi.png" alt="Kuromi" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Kuromi</strong></p>
-                </div>
-                <div class="col-4 text-center">
-                  <img src="images/velas.png" alt="Noche de Velitas" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Noche de Velitas</strong></p>
-                </div>
-                <div class="col-6 text-center">
-                  <img src="images/jardin1.png" alt="Jardín" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Jardín</strong></p>
-                </div>
-                <div class="col-6 text-center">
-                  <img src="images/jardin2.png" alt="Flores Rojas" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Flores Rojas</strong></p>
-                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselGaleria" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselGaleria" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 13: Portafolio organizado igual que Fotografía -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio
-              </h3>
-              <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Proyectos Destacados *</h4>
-              <div class="row g-3 mb-0">
-                <div class="col-4 text-center">
-                  <img src="images/Bellie.jpg" alt="Vogue Billie Eilish" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Vogue Billie Eilish</strong></p>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio</h3>
+              <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Proyectos Destacados *</h4>
+              <div id="carruselDestacados" class="carousel slide carrusel-auto carrusel-lento mt-auto" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active text-center">
+                    <img src="images/Bellie.jpg" alt="Vogue Billie Eilish" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Vogue Billie Eilish</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/blackpink.png" alt="Blackpink Tour" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Blackpink Tour</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/el futuro del diseño.png" alt="El futuro del diseño" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>El futuro del diseño</strong></p>
+                  </div>
                 </div>
-                <div class="col-4 text-center">
-                  <img src="images/blackpink.png" alt="Blackpink Tour" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Blackpink Tour</strong></p>
-                </div>
-                <div class="col-4 text-center">
-                  <img src="images/el futuro del diseño.png" alt="El futuro del diseño" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>El futuro del diseño</strong></p>
-                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselDestacados" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselDestacados" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 14: Proyectos Recientes con 3 logos y nombres debajo -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio
-              </h3>
-              <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Proyectos Recientes</h4>
-              <div class="row g-3 mb-0">
-                <div class="col-4 text-center">
-                  <img src="images/Logo Jeff.png" alt="JEFF'S LEMONADE STAND" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>JEFF'S LEMONADE STAND</strong></p>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio</h3>
+              <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Proyectos Recientes</h4>
+              <div id="carruselRecientes" class="carousel slide carrusel-auto carrusel-lento mt-auto" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active text-center">
+                    <img src="images/Logo Jeff.png" alt="JEFF'S LEMONADE STAND" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>JEFF'S LEMONADE STAND</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/Logo mio.png" alt="Logo Paula Bustos" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Logo Paula Bustos</strong></p>
+                  </div>
+                  <div class="carousel-item text-center">
+                    <img src="images/logo nini.jpg" alt="Logo NP" class="brief-img rounded-3 mb-2">
+                    <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Logo NP</strong></p>
+                  </div>
                 </div>
-                <div class="col-4 text-center">
-                  <img src="images/Logo mio.png" alt="Logo Paula Bustos" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Logo Paula Bustos</strong></p>
-                </div>
-                <div class="col-4 text-center">
-                  <img src="images/logo nini.jpg" alt="Logo NP" class="brief-img-sm rounded-3 mb-2">
-                  <p class="fs-6 mb-0" style="color: #7A8BE1;"><strong>Logo NP</strong></p>
-                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselRecientes" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselRecientes" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Hoja 16: Clientes (23) con punto y aparte y sin texto final extra -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio —
-                Clientes (23)</h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Portafolio — Clientes (23)</h3>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">JEFF'S LEMONADE STAND — Oscar Arrieta</h4>
-              <p class="fs-6 mb-2" style="color: #7A8BE1;">Logo de Jeff Lemonade Stand. Está inspirado en Jeff el
-                Tiburón Terrestre del videojuego Marvel Rivals y del cómic It's Jeff! Vol. 1 #34. Este logo representa
-                el puesto de limonada del personaje.</p>
-              <p class="fs-6 mb-3" style="color: #7A8BE1;">"El trabajo presentado por la diseñadora cumple con la
-                solicitud inicial realizada; además de tener en cuenta los comentarios generados en la retroalimentación,
-                el logo resultante resuelve la necesidad de comunicación planteada e integra herramientas de diseño con la
-                necesidad comunicativa" — Oscar Arrieta</p>
+              <p class="fs-6 mb-2" style="color: #7A8BE1;">Logo de Jeff Lemonade Stand. Está inspirado en Jeff el Tiburón Terrestre del videojuego Marvel Rivals y del cómic It's Jeff! Vol. 1 #34. Este logo representa el puesto de limonada del personaje.</p>
+              <p class="fs-6 mb-3" style="color: #7A8BE1;">"El trabajo presentado por la diseñadora cumple con la solicitud inicial realizada; además de tener en cuenta los comentarios generados en la retroalimentación, el logo resultante resuelve la necesidad de comunicación planteada e integra herramientas de diseño con la necesidad comunicativa" — Oscar Arrieta</p>
               <img src="images/Logo Jeff.png" alt="Logo Jeff's" class="brief-img rounded-3 mt-auto">
             </div>
           </div>
 
-          <!-- Hoja 17: Logo Personal NP -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Logo Personal
-                NP</h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Logo Personal NP</h3>
               <h4 class="fs-5 fw-bold mb-2" style="color: #FC8EBE;">Nancy Peñarete</h4>
               <img src="images/logo nini.jpg" alt="Logo Personal NP" class="brief-img rounded-3 mb-3">
-              <p class="fs-6 mb-2" style="color: #7A8BE1;">Logo Personal NP / Logo Nancy Peñarete: Es un logo que
-                representa el nombre de Nancy Peñarete; las letras "N" y "P" se conjugan para formar un pato o cisne.</p>
-              <p class="fs-6 mb-0" style="color: #7A8BE1;">"Me gustó mucho que la diseñadora cuidara cada detalle,
-                respetara mis preferencias y me brindara una excelente asesoría sobre lo que quería transmitir. Supo
-                atender mis necesidades de forma personalizada y logró darle una identidad propia al logo." — Nancy
-                Peñarete</p>
+              <p class="fs-6 mb-2" style="color: #7A8BE1;">Logo Personal NP / Logo Nancy Peñarete: Es un logo que representa el nombre de Nancy Peñarete; las letras "N" y "P" se conjugan para formar un pato o cisne.</p>
+              <p class="fs-6 mb-0" style="color: #7A8BE1;">"Me gustó mucho que la diseñadora cuidara cada detalle, respetara mis preferencias y me brindara una excelente asesoría sobre lo que quería transmitir. Supo atender mis necesidades de forma personalizada y logró darle una identidad propia al logo." — Nancy Peñarete</p>
             </div>
           </div>
 
-          <!-- Hoja 18: Servicios -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <h3 class="h4 mb-2" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Servicios</h3>
               <h4 class="fs-5 fw-bold mb-1" style="color: #FC8EBE;">Diseño de Marca</h4>
               <ul class="fs-6 mb-3" style="color: #7A8BE1;">
@@ -562,26 +536,20 @@
             </div>
           </div>
 
-          <!-- Cajón pequeño de Proyecto Web con botón Abrir PDF -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
               <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-                <h3 class="h4 mb-0" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Proyecto Web
-                </h3>
+                <h3 class="h4 mb-0" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Proyecto Web</h3>
                 <a href="pdf/Portafolio web.pdf" target="_blank" class="btn btn-sm text-white px-3 py-2"
                   style="background-color: #8B57CA; border: 1px solid #7c0080;">Abrir PDF</a>
               </div>
-              <p class="fs-6 mb-0" style="color: #7A8BE1;">Ficha técnica y portafolio web </p>
+              <p class="fs-6 mb-0" style="color: #7A8BE1;">Ficha técnica y portafolio web</p>
             </div>
           </div>
 
-          <!-- Hojas 12, 15 y 19 juntas: Próximamente... -->
           <div class="col-12 col-md-6">
-            <div class="card h-100 rounded-4 p-4 d-flex flex-column"
-              style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
-              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">
-                Próximamente...*</h3>
+            <div class="card h-100 rounded-4 p-4" style="background-color: #ECDBEB; border: 1px solid #FC8EBE;">
+              <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Próximamente...*</h3>
               <h4 class="fs-5 fw-bold mb-3" style="color: #FC8EBE;">Colaboraciones*</h4>
               <h4 class="fs-5 fw-bold mb-0" style="color: #FC8EBE;">Blog — Artículos</h4>
             </div>
@@ -595,18 +563,15 @@
     <div class="container">
       <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
         <h2 class="h3 mb-0 pb-1 d-inline-block"
-          style="color: #7c0080; border-bottom: 3px solid #7A8BE1; font-family: 'Peach Cake', cursive, sans-serif;">
-          Producto</h2>
+          style="color: #7c0080; border-bottom: 3px solid #7A8BE1; font-family: 'Peach Cake', cursive, sans-serif;">Producto</h2>
         <a href="pdf/Personaje.pdf" target="_blank" class="btn text-white px-4 py-2"
           style="background-color: #8B57CA; border: 1px solid #7c0080;">Abrir PDF</a>
       </div>
       <div class="row g-4">
-        <!-- Bocetos -->
         <div id="bocetos" class="col-12 col-md-4">
           <div class="card h-100 shadow-sm rounded-4 p-4 bg-white" style="border: 2px solid #8B57CA;">
             <h3 class="h4 mb-3" style="color: #8B57CA; font-family: 'Peach Cake', cursive, sans-serif;">Bocetos</h3>
-            <div id="carruselBocetos" class="carousel slide carrusel-auto carrusel-lento mb-3" data-bs-ride="carousel"
-              data-bs-interval="5500">
+            <div id="carruselBocetos" class="carousel slide carrusel-auto carrusel-lento mb-3" data-bs-ride="carousel" data-bs-interval="5500">
               <div class="carousel-inner rounded-3">
                 <div class="carousel-item active">
                   <img src="images/boceto logo 1.png" alt="Boceto logo 1" class="brief-img">
@@ -616,13 +581,11 @@
                 </div>
               </div>
               <button class="carousel-control-prev" type="button" data-bs-target="#carruselBocetos" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"
-                  style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
                 <span class="visually-hidden">Anterior</span>
               </button>
               <button class="carousel-control-next" type="button" data-bs-target="#carruselBocetos" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"
-                  style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
                 <span class="visually-hidden">Siguiente</span>
               </button>
             </div>
@@ -630,12 +593,10 @@
           </div>
         </div>
 
-        <!-- Sketch -->
         <div id="sketch" class="col-12 col-md-4">
           <div class="card h-100 shadow-sm rounded-4 p-4 bg-white" style="border: 2px solid #7A8BE1;">
             <h3 class="h4 mb-3" style="color: #7A8BE1; font-family: 'Peach Cake', cursive, sans-serif;">Sketch</h3>
-            <div id="carruselSketch" class="carousel slide carrusel-auto carrusel-lento mb-3" data-bs-ride="carousel"
-              data-bs-interval="5500">
+            <div id="carruselSketch" class="carousel slide carrusel-auto carrusel-lento mb-3" data-bs-ride="carousel" data-bs-interval="5500">
               <div class="carousel-inner rounded-3">
                 <div class="carousel-item active">
                   <img src="images/lia escenario.jpg" alt="Lía escenario" class="brief-img">
@@ -648,13 +609,11 @@
                 </div>
               </div>
               <button class="carousel-control-prev" type="button" data-bs-target="#carruselSketch" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"
-                  style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
                 <span class="visually-hidden">Anterior</span>
               </button>
               <button class="carousel-control-next" type="button" data-bs-target="#carruselSketch" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"
-                  style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
                 <span class="visually-hidden">Siguiente</span>
               </button>
             </div>
@@ -662,12 +621,10 @@
           </div>
         </div>
 
-        <!-- Wireframes -->
         <div id="wireframes" class="col-12 col-md-4">
           <div class="card h-100 shadow-sm rounded-4 p-4 bg-white" style="border: 2px solid #FC8EBE;">
             <h3 class="h4 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Wireframes</h3>
-            <div id="carruselWireframes" class="carousel slide carrusel-auto carrusel-lento mb-3"
-              data-bs-ride="carousel" data-bs-interval="5500">
+            <div id="carruselWireframes" class="carousel slide carrusel-auto carrusel-lento mb-3" data-bs-ride="carousel" data-bs-interval="5500">
               <div class="carousel-inner rounded-3">
                 <div class="carousel-item active">
                   <img src="images/Wireframe.jpg" alt="Wireframe" class="brief-img">
@@ -679,16 +636,12 @@
                   <img src="images/canon2.png" alt="Canon 2" class="brief-img">
                 </div>
               </div>
-              <button class="carousel-control-prev" type="button" data-bs-target="#carruselWireframes"
-                data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"
-                  style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carruselWireframes" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
                 <span class="visually-hidden">Anterior</span>
               </button>
-              <button class="carousel-control-next" type="button" data-bs-target="#carruselWireframes"
-                data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"
-                  style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+              <button class="carousel-control-next" type="button" data-bs-target="#carruselWireframes" data-bs-slide="next">
+                <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
                 <span class="visually-hidden">Siguiente</span>
               </button>
             </div>
@@ -704,21 +657,40 @@
       <div class="card shadow-sm rounded-4 p-4 p-md-5 bg-white" style="border: 2px solid #7A8BE1;">
         <div class="row align-items-center g-4">
           <div class="col-12 col-lg-7">
-            <h2 class="h3 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Manual de marca
-            </h2>
+            <h2 class="h3 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Manual de marca</h2>
             <p class="fs-6 mb-4" style="color: #7c0080;">Identidad visual, tipografías, usos, paleta de color</p>
-            <div class="d-flex flex-wrap gap-2">
+            <div class="d-flex flex-wrap gap-2 mb-4">
               <span class="badge rounded-pill px-3 py-2" style="background-color: #8B57CA;">#8B57CA</span>
               <span class="badge rounded-pill px-3 py-2" style="background-color: #7A8BE1;">#7A8BE1</span>
-              <span class="badge rounded-pill px-3 py-2"
-                style="background-color: #ECDBEB; color: #7c0080;">#ECDBEB</span>
-              <span class="badge rounded-pill px-3 py-2"
-                style="background-color: #FC8EBE; color: #7c0080;">#FC8EBE</span>
+              <span class="badge rounded-pill px-3 py-2" style="background-color: #ECDBEB; color: #7c0080;">#ECDBEB</span>
+              <span class="badge rounded-pill px-3 py-2" style="background-color: #FC8EBE; color: #7c0080;">#FC8EBE</span>
               <span class="badge rounded-pill px-3 py-2" style="background-color: #7c0080;">#7c0080</span>
+            </div>
+
+            <div id="carruselManual" class="carousel slide carrusel-auto carrusel-lento" data-bs-ride="carousel" data-bs-interval="5500">
+              <div class="carousel-inner rounded-3">
+                <div class="carousel-item active">
+                  <img src="images/Paleta de color.png" alt="Paleta de color" class="brief-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="images/Tipografia.png" alt="Tipografía" class="brief-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="images/Logomiopng.png" alt="Logo Paula Bustos" class="brief-img">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carruselManual" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carruselManual" data-bs-slide="next">
+                <span class="carousel-control-next-icon" style="background-color: rgba(124, 0, 128, 0.55); border-radius: 50%;"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
             </div>
           </div>
           <div class="col-12 col-lg-5 text-lg-end">
-            <a href="manual-de-marca.pdf" target="_blank" class="btn rounded-0 px-4 py-2 text-white"
+            <a href="pdf/Manual de Marca.pdf" target="_blank" class="btn rounded-0 px-4 py-2 text-white"
               style="background-color: #8B57CA; border: 1px solid #7c0080;">Ver manual</a>
           </div>
         </div>
@@ -736,30 +708,25 @@
           <p class="fs-6 mb-3" style="color: #ECDBEB;">Instagram: Paulla-Bustos</p>
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSe2IrXNqJZ3o4eMyGgonp8yA5Enuzw6V6w5yZ9G4Av47YjzIg/viewform?usp=dialog"
             target="_blank" class="btn btn-sm px-4 py-2 fw-bold"
-            style="background-color: #ECDBEB; color: #7c0080; border: 1px solid #7c0080;">Abrir Formulario de
-            Contacto</a>
+            style="background-color: #ECDBEB; color: #7c0080; border: 1px solid #7c0080;">Abrir Formulario de Contacto</a>
           <p class="fs-6 mt-4 mb-0" style="color: #ECDBEB;">Paula Bustos — Diseñadora Gráfica</p>
         </div>
 
         <div class="col-12 col-md-6">
           <div class="card rounded-4 p-4 bg-white" style="border: 2px solid #FC8EBE; color: #7c0080;">
-            <h3 class="h5 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Déjame un
-              mensaje</h3>
+            <h3 class="h5 mb-3" style="color: #7c0080; font-family: 'Peach Cake', cursive, sans-serif;">Déjame un mensaje</h3>
             <form id="formMensaje">
               <div class="mb-2">
                 <label for="nombreContacto" class="form-label small fw-bold mb-1">Nombre</label>
-                <input type="text" id="nombreContacto" class="form-control form-control-sm" placeholder="Tu nombre"
-                  required>
+                <input type="text" id="nombreContacto" class="form-control form-control-sm" placeholder="Tu nombre" required>
               </div>
               <div class="mb-2">
                 <label for="correoContacto" class="form-label small fw-bold mb-1">Correo</label>
-                <input type="email" id="correoContacto" class="form-control form-control-sm"
-                  placeholder="tucorreo@ejemplo.com" required>
+                <input type="email" id="correoContacto" class="form-control form-control-sm" placeholder="tucorreo@ejemplo.com" required>
               </div>
               <div class="mb-3">
                 <label for="comentarioContacto" class="form-label small fw-bold mb-1">Comentario</label>
-                <textarea id="comentarioContacto" rows="3" class="form-control form-control-sm"
-                  placeholder="Escribe tu mensaje o comentario" required></textarea>
+                <textarea id="comentarioContacto" rows="3" class="form-control form-control-sm" placeholder="Escribe tu mensaje o comentario" required></textarea>
               </div>
               <button type="submit" class="btn btn-sm text-white px-4 py-2"
                 style="background-color: #8B57CA; border: 1px solid #7c0080;">Enviar mensaje</button>
@@ -773,21 +740,18 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    document.querySelectorAll('.carrusel-auto').forEach(function (carruselEl) {
-      new bootstrap.Carousel(carruselEl, {
+    document.querySelectorAll('.carrusel-auto').forEach(function (carrusel) {
+      new bootstrap.Carousel(carrusel, {
         interval: 5500,
         ride: 'carousel',
         pause: false
       });
     });
 
-    const formMensaje = document.getElementById('formMensaje');
-    const avisoMensaje = document.getElementById('avisoMensaje');
-
-    formMensaje.addEventListener('submit', function (evento) {
+    document.getElementById('formMensaje').addEventListener('submit', function (evento) {
       evento.preventDefault();
-      avisoMensaje.textContent = '¡Gracias por escribirme! Tu mensaje quedó listo en este cuadro; si deseas enviarlo por Google Forms usa el botón de la izquierda.';
-      formMensaje.reset();
+      document.getElementById('avisoMensaje').textContent = '¡Gracias por escribirme! Tu mensaje quedó listo en este cuadro; si deseas enviarlo por Google Forms usa el botón de la izquierda.';
+      this.reset();
     });
   </script>
 </body>
